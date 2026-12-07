@@ -39,7 +39,7 @@
 <h3>Common mistakes</h3><ul><li>Forgetting drive time and setup between buildings.</li><li>Pricing per visit without checking the monthly total covers your minimum.</li><li>Using someone else's production rates forever. Time your own crew after the first few weeks and update your numbers.</li><li>Not tracking who has paid. Late invoices hurt a small cleaning business more than a lost bid.</li></ul>
 <p class="note">This calculator gives a planning estimate, not financial or legal advice. Check local wage laws, taxes and insurance requirements.</p>
 </article></main>
-<footer class="w"><a href="/">ShiftKit</a>: tools for small service businesses. · <a href="/lawn-mowing-price-calculator/">Lawn mowing price calculator</a></footer>
+<footer class="w"><a href="/">ShiftKit</a>: tools for small service businesses. · <a href="/lawn-mowing-price-calculator/">Lawn mowing price calculator</a> · <a href="https://lucasjourney86.gumroad.com/affiliates">Earn 30% as an affiliate</a></footer>
 <script>
 const $=id=>document.getElementById(id),v=id=>parseFloat($(id).value)||0,usd=(n,d=0)=>'$'+n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d}),r5=n=>Math.ceil(n/5)*5;
 function calc(){const rate=v('type'),sq=v('sqft'),vpw=v('visits');const hv=(rate?sq/rate:0)+(v('rr')*15+v('extra'))/60,vpm=vpw*4.33,hrs=hv*vpm,lab=hrs*v('wage'),cost=lab*(1+v('sup')/100+v('ovh')/100),m=Math.min(v('mar'),95)/100;
