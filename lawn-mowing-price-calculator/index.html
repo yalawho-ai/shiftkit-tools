@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lawn Mowing Price Calculator (Free): How Much to Charge Per Cut | ShiftKit</title>
+<meta name="description" content="Free lawn mowing price calculator. Enter lawn size, mower type, trimming and drive time to get a profitable price per visit, per month and per season. Plus a guide to pricing lawn care.">
+<link rel="canonical" href="https://tools.clearvantacleaning.us/lawn-mowing-price-calculator/"><link rel="stylesheet" href="/style.css"></head><body>
+<header><div class="w"><a href="/">ShiftKit</a><nav><a href="/cleaning-bid-calculator/">Cleaning</a><a href="/lawn-mowing-price-calculator/">Lawn care</a></nav></div></header>
+<main class="w"><section class="hero"><h1>Lawn Mowing Price Calculator</h1>
+<p class="lead">Find out what to charge per cut, per month and per season, based on the lawn size, your equipment and what your time really costs.</p></section>
+<div class="grid">
+<div class="card"><h2 style="margin-top:0">The lawn</h2>
+<label for="sqft">Lawn area to mow (sq ft)</label><input id="sqft" type="number" value="8000" min="0">
+<p class="note" style="margin:4px 0 0">Tip: measure it on Google Maps (right-click → Measure distance). A quarter-acre lot is about 10,900 sq ft in total, and the lawn is usually less.</p>
+<label for="mower">Mower</label><select id="mower"><option value="10000">21" push mower</option><option value="25000" selected>36"–48" walk-behind</option><option value="50000">52"–60" zero-turn rider</option></select>
+<label for="vpm">Visits per month</label><input id="vpm" type="number" value="4" min="0">
+<label for="trim">Trimming & edging minutes per visit</label><input id="trim" type="number" value="15" min="0">
+<label for="blow">Blowing / cleanup minutes per visit</label><input id="blow" type="number" value="5" min="0">
+<label for="drive">Drive & setup minutes per stop</label><input id="drive" type="number" value="15" min="0">
+<h2>Your costs</h2>
+<label for="wage">Labor cost per hour</label><input id="wage" type="number" value="18" step="0.5">
+<label for="eq">Equipment & fuel (% of labor)</label><input id="eq" type="number" value="25">
+<label for="ovh">Overhead (% of labor)</label><input id="ovh" type="number" value="20">
+<label for="mar">Target profit margin (% of price)</label><input id="mar" type="number" value="30">
+<label for="min">Minimum price per visit ($)</label><input id="min" type="number" value="40">
+<label for="season">Months in your mowing season</label><input id="season" type="number" value="8">
+</div>
+<div class="card"><h2 style="margin-top:0">Your price</h2>
+<div class="res"><div>Recommended price per visit</div><div class="big" id="price">$0</div>
+<table><tr><td>Monthly price</td><td id="mo"></td></tr><tr><td>Season total</td><td id="se"></td></tr><tr><td>Labor hours per visit</td><td id="hrs"></td></tr><tr><td>Cost per visit</td><td id="cost"></td></tr><tr><td>Profit per visit</td><td id="profit"></td></tr><tr><td>Effective rate per labor hour</td><td id="eff"></td></tr></table></div>
+<h3>Good / Better / Best quote (per visit)</h3>
+<div class="tiers"><div>Good<b id="t1"></b>mow, trim, edge, blow</div><div>Better<b id="t2"></b>+ weeding, shrubs</div><div>Best<b id="t3"></b>+ cleanups, hedges</div></div>
+<p class="note">Better = +20%, Best = +45%, rounded to the nearest $5. Mowing speeds assume open lawn with few obstacles; time your own jobs.</p>
+<div class="card" style="margin-top:16px;background:#fffaf0"><b>Want this as a spreadsheet?</b> The Lawn Care & Landscaping Bid & Profit Kit adds an add-on estimator (cleanups, mulch, aeration, hedges, gutters), a client quote, an invoice tracker that flags overdue customers, and a monthly profit summary. Excel + Google Sheets.<br><a class="btn" href="https://lucasjourney86.gumroad.com/l/kandrd">Get the kit: $19</a></div>
+</div></div>
+<article>
+<h2>How to price lawn mowing</h2>
+<p>Lawn care pricing goes wrong in two ways: charging a flat "$30 a yard" no matter the size, or forgetting the time you spend driving, unloading and trimming. Pricing from your time per visit fixes both.</p>
+<h3>1. Measure the lawn, not the lot</h3><p>Use the mowable area. Houses, driveways and beds don't get mowed. Satellite views on Google Maps or your county's property site make this quick.</p>
+<h3>2. Work out your time per visit</h3><p>Divide the lawn area by how many square feet your mower covers in an hour. A bigger mower is faster, but only on open lawns; tight backyards with gates and obstacles slow every mower down. Then add trimming, edging, blowing, and the drive and setup time for each stop. That last part is often 15 minutes or more and is the cost new operators forget most often.</p>
+<h3>3. Add equipment, fuel and overhead</h3><p>Mowers, trimmers, blades, line, repairs and fuel add up. So do insurance, your truck and trailer, and your phone. Expressing these as a percentage of labor keeps your price honest as the job size changes.</p>
+<h3>4. Set a minimum per visit</h3><p>Small lawns still cost you a full drive and setup. A minimum price per stop protects you from routes full of tiny jobs that look busy but don't pay.</p>
+<h3>5. Sell the season and the add-ons</h3><p>Quote a monthly or season price so customers budget for it and you get steady work. Then offer add-ons, such as spring and fall cleanups, mulch, aeration, overseeding and hedge trimming, which often pay more per hour than mowing.</p>
+<h3>Check your effective hourly rate</h3><p>Divide your price per visit by the labor hours. If the number is lower than you want to earn per hour, the job is underpriced, the route is inefficient, or the equipment is too small for the lawn.</p>
+<p class="note">Fertilizer, weed-control and pesticide applications need a state applicator license in many states. This calculator gives a planning estimate, not financial or legal advice.</p>
+</article></main>
+<footer class="w"><a href="/">ShiftKit</a>: tools for small service businesses. · <a href="/cleaning-bid-calculator/">Commercial cleaning bid calculator</a></footer>
+<script>
+const $=id=>document.getElementById(id),v=id=>parseFloat($(id).value)||0,usd=(n,d=0)=>'$'+n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d}),r5=n=>Math.ceil(n/5)*5;
+function calc(){const hv=v('sqft')/v('mower')+(v('trim')+v('blow')+v('drive'))/60,cost=hv*v('wage')*(1+v('eq')/100+v('ovh')/100),m=Math.min(v('mar'),95)/100,p=Math.max(v('min'),r5(cost/(1-m)));
+$('price').textContent=usd(p);$('mo').textContent=usd(p*v('vpm'));$('se').textContent=usd(p*v('vpm')*v('season'));$('hrs').textContent=hv.toFixed(2);$('cost').textContent=usd(cost,2);$('profit').textContent=usd(p-cost,2);$('eff').textContent=hv?usd(p/hv,2):'-';
+$('t1').textContent=usd(p);$('t2').textContent=usd(r5(p*1.2));$('t3').textContent=usd(r5(p*1.45));}
+document.querySelectorAll('input,select').forEach(e=>e.addEventListener('input',calc));calc();
+</script></body></html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Commercial Cleaning Bid Calculator (Free): How Much to Charge | ShiftKit</title>
+<meta name="description" content="Free commercial cleaning bid calculator. Enter square feet, building type, visits per week and restrooms to get a profitable monthly price and a 3-tier quote. Plus a step-by-step guide to bidding janitorial jobs.">
+<link rel="canonical" href="https://tools.clearvantacleaning.us/cleaning-bid-calculator/"><link rel="stylesheet" href="/style.css"></head><body>
+<header><div class="w"><a href="/">ShiftKit</a><nav><a href="/cleaning-bid-calculator/">Cleaning</a><a href="/lawn-mowing-price-calculator/">Lawn care</a></nav></div></header>
+<main class="w"><section class="hero"><h1>Commercial Cleaning Bid Calculator</h1>
+<p class="lead">Work out a monthly price for any office, clinic, school or retail cleaning job that covers your labor, supplies and overhead, and still leaves you a profit.</p></section>
+<div class="grid">
+<div class="card"><h2 style="margin-top:0">The building</h2>
+<label for="type">Facility type</label><select id="type">
+<option value="2500">Office</option><option value="1800">Medical / dental clinic</option><option value="2000">Daycare / school</option><option value="3000">Retail store</option><option value="1200">Restaurant (front of house)</option><option value="2000">Gym / fitness</option><option value="3000">Church / event space</option><option value="5000">Warehouse / light industrial</option></select>
+<label for="sqft">Cleanable square feet</label><input id="sqft" type="number" value="4200" min="0">
+<label for="visits">Visits per week</label><input id="visits" type="number" value="5" min="0">
+<label for="rr">Restrooms</label><input id="rr" type="number" value="3" min="0">
+<label for="extra">Extra minutes per visit (trash runs, kitchen, glass)</label><input id="extra" type="number" value="20" min="0">
+<h2>Your costs</h2>
+<label for="wage">Labor cost per hour (wage + payroll taxes)</label><input id="wage" type="number" value="18" step="0.5">
+<label for="sup">Supplies (% of labor)</label><input id="sup" type="number" value="8">
+<label for="ovh">Overhead (% of labor)</label><input id="ovh" type="number" value="15">
+<label for="mar">Target profit margin (% of price)</label><input id="mar" type="number" value="25">
+<label for="min">Minimum monthly price ($)</label><input id="min" type="number" value="300">
+</div>
+<div class="card"><h2 style="margin-top:0">Your price</h2>
+<div class="res"><div>Recommended monthly price</div><div class="big" id="price">$0</div>
+<table><tr><td>Labor hours per month</td><td id="hrs"></td></tr><tr><td>Total cost per month</td><td id="cost"></td></tr><tr><td>Profit per month</td><td id="profit"></td></tr><tr><td>Price per visit</td><td id="pv"></td></tr><tr><td>Price per sq ft per month</td><td id="psf"></td></tr><tr><td>Effective rate per labor hour</td><td id="eff"></td></tr></table></div>
+<h3>Good / Better / Best quote</h3>
+<div class="tiers"><div>Good<b id="t1"></b>/month</div><div>Better<b id="t2"></b>/month</div><div>Best<b id="t3"></b>/month</div></div>
+<p class="note">Better = +15%, Best = +35%, rounded to the nearest $5. Production rates are typical starting points; time your own crew for accurate bids.</p>
+<div class="card" style="margin-top:16px;background:#fffaf0"><b>Want this as a spreadsheet?</b> The Commercial Cleaning Bid & Profit Kit adds a ready-to-send client quote, editable production rates, an invoice tracker that flags overdue clients, and a monthly profit summary. Excel + Google Sheets.<br><a class="btn" href="https://lucasjourney86.gumroad.com/l/tbcytq">Get the kit: $19</a></div>
+</div></div>
+<article>
+<h2>How to bid a commercial cleaning job</h2>
+<p>Most new cleaning businesses price by guessing, or by copying a competitor's number. Both are risky: if you guess low you work for less than minimum wage, and if you guess high you lose the contract. The reliable method is to price from your <b>labor hours</b>, because labor is usually the largest cost of a janitorial job.</p>
+<h3>1. Measure the cleanable square footage</h3><p>Walk the building or ask for a floor plan. Count only the areas you will clean. Note the number of restrooms, breakrooms and any special areas (glass, kitchens, gym floors), because these take longer than open floor.</p>
+<h3>2. Estimate labor hours with a production rate</h3><p>A production rate is how many square feet one cleaner can clean in an hour. It depends on the building: open offices are fast, medical clinics and restaurants are slower because of disinfection and detail work. Divide the square footage by the production rate, then add time for restrooms and extras. Multiply by visits per month (visits per week × 4.33).</p>
+<h3>3. Add up your costs</h3><p>Multiply the labor hours by what an hour of labor really costs you, including payroll taxes and workers' comp, not just the wage. Then add supplies (often 5–10% of labor) and overhead such as insurance, fuel and admin time.</p>
+<h3>4. Price for profit, not markup</h3><p>To hit a target margin, divide your total cost by (1 − margin). For a 25% margin, a $1,000 cost becomes $1,333, not $1,250. Many cleaners confuse markup with margin and end up with less profit than they planned.</p>
+<h3>5. Offer three options</h3><p>A Good / Better / Best quote lets the client choose the level of service instead of saying yes or no to a single number. The middle option is often the one they pick.</p>
+<h3>Common mistakes</h3><ul><li>Forgetting drive time and setup between buildings.</li><li>Pricing per visit without checking the monthly total covers your minimum.</li><li>Using someone else's production rates forever. Time your own crew after the first few weeks and update your numbers.</li><li>Not tracking who has paid. Late invoices hurt a small cleaning business more than a lost bid.</li></ul>
+<p class="note">This calculator gives a planning estimate, not financial or legal advice. Check local wage laws, taxes and insurance requirements.</p>
+</article></main>
+<footer class="w"><a href="/">ShiftKit</a>: tools for small service businesses. · <a href="/lawn-mowing-price-calculator/">Lawn mowing price calculator</a></footer>
+<script>
+const $=id=>document.getElementById(id),v=id=>parseFloat($(id).value)||0,usd=(n,d=0)=>'$'+n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d}),r5=n=>Math.ceil(n/5)*5;
+function calc(){const rate=v('type'),sq=v('sqft'),vpw=v('visits');const hv=(rate?sq/rate:0)+(v('rr')*15+v('extra'))/60,vpm=vpw*4.33,hrs=hv*vpm,lab=hrs*v('wage'),cost=lab*(1+v('sup')/100+v('ovh')/100),m=Math.min(v('mar'),95)/100;
+const p=Math.max(v('min'),r5(cost/(1-m)));$('price').textContent=usd(p);$('hrs').textContent=hrs.toFixed(1);$('cost').textContent=usd(cost,2);$('profit').textContent=usd(p-cost,2);
+$('pv').textContent=vpm?usd(p/vpm,2):'-';$('psf').textContent=sq?'$'+(p/sq).toFixed(3):'-';$('eff').textContent=hrs?usd(p/hrs,2):'-';$('t1').textContent=usd(p);$('t2').textContent=usd(r5(p*1.15));$('t3').textContent=usd(r5(p*1.35));}
+document.querySelectorAll('input,select').forEach(e=>e.addEventListener('input',calc));$('type').value='1800';calc();
+</script></body></html>
