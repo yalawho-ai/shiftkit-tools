@@ -14,3 +14,5 @@ label{display:block;font-weight:600;margin:12px 0 4px;font-size:.95rem}input,sel
 .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}.tiers div{background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px;text-align:center}.tiers b{display:block;font-size:1.3rem}
 .note{font-size:.9rem;color:var(--muted)}footer{margin-top:50px;padding:24px 0;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}
 article{max-width:760px}
+
+.embed-credit{display:none}.embed header,.embed footer,.embed article,.embed .hero,.embed .card[style*="fffaf0"]{display:none}.embed .embed-credit{display:block;text-align:center}.embed body{background:#fff}
